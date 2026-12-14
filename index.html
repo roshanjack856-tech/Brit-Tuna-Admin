@@ -11,15 +11,15 @@
 
   <meta
     name="description"
-    content="Brit.Tuna Admin Portal Login"
+    content="GoldenGiza Admin Portal Login"
   >
 
   <meta
     name="theme-color"
-    content="#1f5a3a"
+    content="#111111"
   >
 
-  <title>Admin Login | Brit.Tuna</title>
+  <title>Admin Login | GoldenGiza</title>
 
   <!-- Google Fonts -->
   <link
@@ -48,6 +48,11 @@
     rel="stylesheet"
     href="responsive.css"
   >
+
+  <link
+    rel="stylesheet"
+    href="admin-theme.css"
+  >
 </head>
 
 
@@ -67,24 +72,7 @@
         <section class="auth-card">
 
           <!-- LOGO -->
-          <div
-            style="
-              width:64px;
-              height:64px;
-              border-radius:18px;
-              background:#1f5a3a;
-              color:#ffffff;
-              display:flex;
-              align-items:center;
-              justify-content:center;
-              font-family:'Fraunces',serif;
-              font-size:30px;
-              font-weight:700;
-              margin:0 auto 18px;
-            "
-          >
-            B
-          </div>
+          <div class="auth-logo"><svg viewBox="0 0 64 64" width="44" height="44" aria-hidden="true" focusable="false"><defs><linearGradient id="ggG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbe9a0"/><stop offset=".5" stop-color="#e2b93b"/><stop offset="1" stop-color="#9c7a1a"/></linearGradient></defs><circle cx="32" cy="32" r="30" fill="none" stroke="url(#ggG)" stroke-width="2"/><circle cx="32" cy="14" r="4.6" fill="url(#ggG)"/><polygon points="32,22 11,50 53,50" fill="url(#ggG)"/><g stroke="#111" stroke-width="1.5" stroke-linecap="round"><line x1="26.3" y1="30" x2="37.7" y2="30"/><line x1="20.6" y1="38" x2="43.4" y2="38"/><line x1="14.9" y1="46" x2="49.1" y2="46"/><line x1="32" y1="30" x2="32" y2="38"/><line x1="26" y1="38" x2="26" y2="46"/><line x1="38" y1="38" x2="38" y2="46"/></g></svg></div>
 
 
           <div
@@ -99,7 +87,7 @@
             </h1>
 
             <p class="muted">
-              Sign in to manage the Brit.Tuna marketplace.
+              Sign in to manage the GoldenGiza marketplace.
             </p>
 
           </div>
@@ -514,7 +502,9 @@
 
           'products.html',
 
-          'orders.html'
+          'orders.html',
+
+          'admin-payments.html'
 
         ];
 
@@ -746,7 +736,7 @@
              * https://brit-tuna-admin.vercel.app/
              *
              * It DOES NOT redirect to the
-             * main Brit.Tuna customer website.
+             * main GoldenGiza customer website.
              */
 
             var adminPortalUrl =
