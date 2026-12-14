@@ -17,10 +17,10 @@
 
   <meta
     name="theme-color"
-    content="#1f5a3a"
+    content="#111111"
   >
 
-  <title>Orders | Brit.Tuna Admin</title>
+  <title>Orders | GoldenGiza Admin</title>
 
 
   <!-- Google Fonts -->
@@ -54,6 +54,11 @@
     href="responsive.css"
   >
 
+  <link
+    rel="stylesheet"
+    href="admin-theme.css"
+  >
+
 
   <style>
 
@@ -77,7 +82,7 @@
 
     .orders-page-header h1 {
       margin: 0 0 6px;
-      color: #173d29;
+      color: #111111;
       font-family: "Fraunces", serif;
     }
 
@@ -133,7 +138,7 @@
 
     .orders-stat {
       padding: 18px;
-      border: 1px solid rgba(31, 90, 58, 0.12);
+      border: 1px solid rgba(17, 17, 17, 0.12);
       border-radius: 15px;
       background: #ffffff;
     }
@@ -149,7 +154,7 @@
 
 
     .orders-stat-value {
-      color: #173d29;
+      color: #111111;
       font-size: 1.45rem;
       font-weight: 700;
     }
@@ -168,7 +173,7 @@
       gap: 14px;
       margin-bottom: 22px;
       padding: 18px;
-      border: 1px solid rgba(31, 90, 58, 0.12);
+      border: 1px solid rgba(17, 17, 17, 0.12);
       border-radius: 15px;
       background: #ffffff;
     }
@@ -213,7 +218,7 @@
 
     .admin-order-card {
       padding: 22px;
-      border: 1px solid rgba(31, 90, 58, 0.12);
+      border: 1px solid rgba(17, 17, 17, 0.12);
       border-radius: 18px;
       background: #ffffff;
       box-shadow: 0 7px 25px rgba(25, 50, 35, 0.05);
@@ -232,7 +237,7 @@
 
     .admin-order-header h2 {
       margin: 0 0 5px;
-      color: #173d29;
+      color: #111111;
       font-family: "Fraunces", serif;
       font-size: 1.3rem;
     }
@@ -246,7 +251,7 @@
 
 
     .order-amount {
-      color: #1f5a3a;
+      color: #111111;
       font-size: 1.3rem;
       font-weight: 700;
       white-space: nowrap;
@@ -274,8 +279,8 @@
       font-size: 0.76rem;
       font-weight: 700;
       text-transform: capitalize;
-      background: #eef4ef;
-      color: #1f5a3a;
+      background: #fff3c4;
+      color: #111111;
     }
 
 
@@ -286,8 +291,8 @@
 
 
     .status-badge.confirmed {
-      background: #e9f5ec;
-      color: #1f6d3c;
+      background: #fff3c4;
+      color: #5c4600;
     }
 
 
@@ -352,7 +357,7 @@
     .order-info-box {
       padding: 13px;
       border-radius: 11px;
-      background: #f8faf8;
+      background: #f7f7f5;
     }
 
 
@@ -389,7 +394,7 @@
       margin: 18px 0;
       padding: 15px;
       border-radius: 12px;
-      background: #f7f9f7;
+      background: #f7f7f5;
     }
 
 
@@ -424,8 +429,8 @@
       padding: 9px 15px;
       border: 0;
       border-radius: 9px;
-      background: #1f5a3a;
-      color: #ffffff;
+      background: #111111;
+      color: #ffc700;
       font: inherit;
       font-weight: 700;
       cursor: pointer;
@@ -483,7 +488,7 @@
 
     .order-table th {
       color: #68736c;
-      background: #f8faf8;
+      background: #f7f7f5;
       font-size: 0.76rem;
       font-weight: 700;
     }
@@ -516,8 +521,8 @@
       align-items: center;
       padding: 5px 8px;
       border-radius: 7px;
-      background: #edf5ef;
-      color: #1f5a3a;
+      background: #fff3c4;
+      color: #111111;
       font-size: 0.75rem;
       font-weight: 700;
     }
@@ -600,7 +605,7 @@
     .seller-items-total-value {
       display: block;
       margin-top: 4px;
-      color: #1f5a3a;
+      color: #111111;
       font-size: 1.15rem;
       font-weight: 700;
     }
@@ -614,7 +619,7 @@
       margin-top: 18px;
       padding: 12px 14px;
       border-radius: 10px;
-      background: #f8faf8;
+      background: #f7f7f5;
       color: #66716a;
       font-size: 0.78rem;
       line-height: 1.6;
@@ -622,7 +627,7 @@
 
 
     .order-note strong {
-      color: #1f5a3a;
+      color: #111111;
     }
 
 
@@ -632,7 +637,7 @@
 
     .orders-empty {
       padding: 45px 20px;
-      border: 1px solid rgba(31, 90, 58, 0.12);
+      border: 1px solid rgba(17, 17, 17, 0.12);
       border-radius: 17px;
       background: #ffffff;
       text-align: center;
@@ -641,7 +646,7 @@
 
     .orders-empty h2 {
       margin-top: 0;
-      color: #173d29;
+      color: #111111;
     }
 
 
@@ -804,7 +809,7 @@
 
             <p>
               Manage customer orders and monitor seller
-              fulfillment across the Brit.Tuna marketplace.
+              fulfillment across the GoldenGiza marketplace.
             </p>
 
           </div>
@@ -1596,7 +1601,7 @@
 
 
         console.log(
-          "Brit.Tuna Admin Orders:",
+          "GoldenGiza Admin Orders:",
           orders
         );
 
@@ -1964,7 +1969,7 @@
                         item.seller_id
                       )
 
-                    : '<span class="product-meta-text">Brit.Tuna / No seller</span>'
+                    : '<span class="product-meta-text">GoldenGiza / No seller</span>'
                   }
 
                 </td>
@@ -3087,7 +3092,7 @@
         catch (error) {
 
           console.error(
-            "Brit.Tuna Admin Orders error:",
+            "GoldenGiza Admin Orders error:",
             error
           );
 
