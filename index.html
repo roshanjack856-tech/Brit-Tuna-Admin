@@ -11,7 +11,7 @@
 
   <meta
     name="description"
-    content="GoldenGiza Admin Portal Login"
+    content="RexBazaar Admin Portal Login"
   >
 
   <meta
@@ -19,7 +19,7 @@
     content="#111111"
   >
 
-  <title>Admin Login | GoldenGiza</title>
+  <title>Admin Login | RexBazaar</title>
 
   <!-- Google Fonts -->
   <link
@@ -87,7 +87,7 @@
             </h1>
 
             <p class="muted">
-              Sign in to manage the GoldenGiza marketplace.
+              Sign in to manage the RexBazaar marketplace.
             </p>
 
           </div>
@@ -163,6 +163,8 @@
 
             </div>
 
+
+            <div id="captcha-box" style="margin:0 0 14px"></div>
 
             <button
               id="login-button"
@@ -246,8 +248,10 @@
 
   <!-- PROJECT FILES -->
   <script src="config.js"></script>
+  <script src="captcha.js"></script>
   <script src="supabase.js"></script>
   <script src="script.js"></script>
+  <script>window.ggCaptcha = window.BTCaptcha ? BTCaptcha.mount(document.getElementById("captcha-box")) : null;</script>
 
 
   <!-- LOGIN LOGIC -->
@@ -604,6 +608,23 @@
           }
 
 
+          var captchaToken = '';
+
+          if (window.ggCaptcha && window.ggCaptcha.enabled) {
+
+            captchaToken = await window.ggCaptcha.token();
+
+            if (!captchaToken) {
+
+              showMessage('Please complete the security check.', 'error');
+
+              return;
+
+            }
+
+          }
+
+
           loginButton.disabled = true;
 
           googleButton.disabled = true;
@@ -623,9 +644,13 @@
                     email,
 
                   password:
-                    password
+                    password,
+
+                  options: { captchaToken: captchaToken || undefined }
 
                 });
+
+            if (window.ggCaptcha) window.ggCaptcha.reset();
 
 
             if (result.error) {
@@ -736,7 +761,7 @@
              * https://brit-tuna-admin.vercel.app/
              *
              * It DOES NOT redirect to the
-             * main GoldenGiza customer website.
+             * main RexBazaar customer website.
              */
 
             var adminPortalUrl =
